@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "github-main",
-  "generatedAt": "2026-12-01T13:32:26Z",
+  "generatedAt": "2026-12-03T13:37:38Z",
   "minAppVersionCode": 1,
   "bundles": [
     {
@@ -1598,6 +1598,24 @@
       "sizeBytes": 2011496,
       "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261130.bundle.zip",
       "sha256": "c7826cedaca4b6aeadbff6f09957b410bc3e768e3423c83ebac46c2e53f7816a",
+      "signature": "local-test-unsigned",
+      "encryption": {
+        "mode": "none"
+      }
+    },
+    {
+      "id": "scene-system_news__bloomberg_daily_20261202-v1",
+      "type": "scene_pack",
+      "packId": "system_news__bloomberg_daily_20261202",
+      "title": "Bloomberg Tech Daily Vocab 2026-12-02 (彭博科技每日词汇)",
+      "description": "彭博 Bloomberg Tech 2026-12-02《AWS CEO Matt Garman Talks Amazon's Next Moves》每日英语学习包：20 词 / 10 短语 / 12 例句 / 4 对话，4 个 Mission。",
+      "level": "B1-C1",
+      "wordCount": 20,
+      "sentenceCount": 12,
+      "version": 1,
+      "sizeBytes": 2179001,
+      "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261202.bundle.zip",
+      "sha256": "98f3fa7e8bd37511ff57c9f282826fe8a8c2cbacfe6a0a639e3c124a9f1d3f27",
       "signature": "local-test-unsigned",
       "encryption": {
         "mode": "none"
