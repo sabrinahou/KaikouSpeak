@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "github-main",
-  "generatedAt": "2026-12-03T13:37:38Z",
+  "generatedAt": "2026-12-04T13:34:58Z",
   "minAppVersionCode": 1,
   "bundles": [
     {
@@ -1616,6 +1616,24 @@
       "sizeBytes": 2179001,
       "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261202.bundle.zip",
       "sha256": "98f3fa7e8bd37511ff57c9f282826fe8a8c2cbacfe6a0a639e3c124a9f1d3f27",
+      "signature": "local-test-unsigned",
+      "encryption": {
+        "mode": "none"
+      }
+    },
+    {
+      "id": "scene-system_news__bloomberg_daily_20261203-v1",
+      "type": "scene_pack",
+      "packId": "system_news__bloomberg_daily_20261203",
+      "title": "Bloomberg Tech Daily Vocab 2026-12-03 (彭博科技每日词汇)",
+      "description": "彭博 Bloomberg Tech 2026-12-03《Special Edition: Key Takeaways From Jensen Huang's Senate Testimony》每日英语学习包：20 词 / 10 短语 / 12 例句 / 4 对话，4 个 Mission。",
+      "level": "B1-C1",
+      "wordCount": 20,
+      "sentenceCount": 12,
+      "version": 1,
+      "sizeBytes": 1985681,
+      "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261203.bundle.zip",
+      "sha256": "dac1a3b6cc35c81f85cc91b118c857de1715e79f033560f377c7c7dd67b6db2b",
       "signature": "local-test-unsigned",
       "encryption": {
         "mode": "none"
