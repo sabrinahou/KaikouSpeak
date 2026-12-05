@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "github-main",
-  "generatedAt": "2026-12-04T13:34:58Z",
+  "generatedAt": "2026-12-05T13:38:32Z",
   "minAppVersionCode": 1,
   "bundles": [
     {
@@ -1634,6 +1634,24 @@
       "sizeBytes": 1985681,
       "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261203.bundle.zip",
       "sha256": "dac1a3b6cc35c81f85cc91b118c857de1715e79f033560f377c7c7dd67b6db2b",
+      "signature": "local-test-unsigned",
+      "encryption": {
+        "mode": "none"
+      }
+    },
+    {
+      "id": "scene-system_news__bloomberg_daily_20261204-v1",
+      "type": "scene_pack",
+      "packId": "system_news__bloomberg_daily_20261204",
+      "title": "Bloomberg Tech Daily Vocab 2026-12-04 (彭博科技每日词汇)",
+      "description": "彭博 Bloomberg Tech 2026-12-04《Nvidia Shares Slide as Huang Faces Mounting Scrutiny》每日英语学习包：24 词 / 12 短语 / 12 例句 / 4 对话，4 个 Mission。",
+      "level": "B1-C1",
+      "wordCount": 24,
+      "sentenceCount": 12,
+      "version": 1,
+      "sizeBytes": 4091274,
+      "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261204.bundle.zip",
+      "sha256": "5d7522355fad2bf1284c5eba65ad783f2fd7677860b22e04cf4fae5130bbb9d7",
       "signature": "local-test-unsigned",
       "encryption": {
         "mode": "none"
