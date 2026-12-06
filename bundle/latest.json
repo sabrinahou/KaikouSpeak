@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "github-main",
-  "generatedAt": "2026-12-05T13:38:32Z",
+  "generatedAt": "2026-12-06T13:32:37Z",
   "minAppVersionCode": 1,
   "bundles": [
     {
@@ -1652,6 +1652,24 @@
       "sizeBytes": 4091274,
       "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261204.bundle.zip",
       "sha256": "5d7522355fad2bf1284c5eba65ad783f2fd7677860b22e04cf4fae5130bbb9d7",
+      "signature": "local-test-unsigned",
+      "encryption": {
+        "mode": "none"
+      }
+    },
+    {
+      "id": "scene-system_news__bloomberg_daily_20261205-v1",
+      "type": "scene_pack",
+      "packId": "system_news__bloomberg_daily_20261205",
+      "title": "Bloomberg Tech Daily Vocab 2026-12-05 (彭博科技每日词汇)",
+      "description": "彭博 Bloomberg Tech 2026-12-05《Weekend Listen: Power On Talks to Meta's Andrew Bosworth and Alan Dye About Their Plan to Replace the iPhone》每日英语学习包：24 词 / 12 短语 / 12 例句 / 4 对话，4 个 Mission。",
+      "level": "B1-C1",
+      "wordCount": 24,
+      "sentenceCount": 12,
+      "version": 1,
+      "sizeBytes": 4808005,
+      "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261205.bundle.zip",
+      "sha256": "91dacce7772429d3a8f08182e8ba790bb2d9d4094a77795f7cff06307ca2c6cf",
       "signature": "local-test-unsigned",
       "encryption": {
         "mode": "none"
