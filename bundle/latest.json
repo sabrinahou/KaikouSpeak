@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "github-main",
-  "generatedAt": "2026-12-06T13:32:37Z",
+  "generatedAt": "2026-12-08T13:31:12Z",
   "minAppVersionCode": 1,
   "bundles": [
     {
@@ -1670,6 +1670,24 @@
       "sizeBytes": 4808005,
       "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261205.bundle.zip",
       "sha256": "91dacce7772429d3a8f08182e8ba790bb2d9d4094a77795f7cff06307ca2c6cf",
+      "signature": "local-test-unsigned",
+      "encryption": {
+        "mode": "none"
+      }
+    },
+    {
+      "id": "scene-system_news__bloomberg_daily_20261207-v1",
+      "type": "scene_pack",
+      "packId": "system_news__bloomberg_daily_20261207",
+      "title": "Bloomberg Tech Daily Vocab 2026-12-07 (彭博科技每日词汇)",
+      "description": "彭博 Bloomberg Tech 2026-12-07《Tesla-SpaceX Merger Collapses, Nvidia Crisis Deepens》每日英语学习包：24 词 / 12 短语 / 12 例句 / 4 对话，4 个 Mission。",
+      "level": "B1-C1",
+      "wordCount": 24,
+      "sentenceCount": 12,
+      "version": 1,
+      "sizeBytes": 4369179,
+      "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261207.bundle.zip",
+      "sha256": "2de474bc7d224d0a82495ca87e5dec8bccc888f0af4f6946dcc8e676037c592b",
       "signature": "local-test-unsigned",
       "encryption": {
         "mode": "none"
