@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "github-main",
-  "generatedAt": "2026-12-08T13:31:12Z",
+  "generatedAt": "2026-12-09T13:31:25Z",
   "minAppVersionCode": 1,
   "bundles": [
     {
@@ -1688,6 +1688,24 @@
       "sizeBytes": 4369179,
       "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261207.bundle.zip",
       "sha256": "2de474bc7d224d0a82495ca87e5dec8bccc888f0af4f6946dcc8e676037c592b",
+      "signature": "local-test-unsigned",
+      "encryption": {
+        "mode": "none"
+      }
+    },
+    {
+      "id": "scene-system_news__bloomberg_daily_20261208-v1",
+      "type": "scene_pack",
+      "packId": "system_news__bloomberg_daily_20261208",
+      "title": "Bloomberg Tech Daily Vocab 2026-12-08 (彭博科技每日词汇)",
+      "description": "彭博 Bloomberg Tech 2026-12-08《Nvidia Faces New Questions Over China Chip Smuggling》每日英语学习包：24 词 / 12 短语 / 12 例句 / 4 对话，4 个 Mission。",
+      "level": "B1-C1",
+      "wordCount": 24,
+      "sentenceCount": 12,
+      "version": 1,
+      "sizeBytes": 5168266,
+      "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261208.bundle.zip",
+      "sha256": "55966c1c2b51cf160db0628445fe1b06d52e1a26e71022bc5dd1ccbb7de8d9cc",
       "signature": "local-test-unsigned",
       "encryption": {
         "mode": "none"
