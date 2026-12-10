@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "github-main",
-  "generatedAt": "2026-12-09T13:31:25Z",
+  "generatedAt": "2026-12-10T13:30:34Z",
   "minAppVersionCode": 1,
   "bundles": [
     {
@@ -1706,6 +1706,24 @@
       "sizeBytes": 5168266,
       "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261208.bundle.zip",
       "sha256": "55966c1c2b51cf160db0628445fe1b06d52e1a26e71022bc5dd1ccbb7de8d9cc",
+      "signature": "local-test-unsigned",
+      "encryption": {
+        "mode": "none"
+      }
+    },
+    {
+      "id": "scene-system_news__bloomberg_daily_20261209-v1",
+      "type": "scene_pack",
+      "packId": "system_news__bloomberg_daily_20261209",
+      "title": "Bloomberg Tech Daily Vocab 2026-12-09 (彭博科技每日词汇)",
+      "description": "彭博 Bloomberg Tech 2026-12-09《Instant Reaction: Nvidia Makes Delayed SEC Filing, Warns of 'Material' Fines》每日英语学习包：20 词 / 10 短语 / 12 例句 / 4 对话，4 个 Mission。",
+      "level": "B1-C1",
+      "wordCount": 20,
+      "sentenceCount": 12,
+      "version": 1,
+      "sizeBytes": 4240493,
+      "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261209.bundle.zip",
+      "sha256": "e15f8f03586c1df433b494146e2fd8381521e0de6bfaa80a7609db4991568db8",
       "signature": "local-test-unsigned",
       "encryption": {
         "mode": "none"
