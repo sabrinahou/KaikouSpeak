@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "github-main",
-  "generatedAt": "2026-12-11T13:31:46Z",
+  "generatedAt": "2026-12-12T13:28:53Z",
   "minAppVersionCode": 1,
   "bundles": [
     {
@@ -1742,6 +1742,24 @@
       "sizeBytes": 4992992,
       "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261210.bundle.zip",
       "sha256": "c09ab9c319902735f7006c583a54bacb80f288a84ac013ea24ec5dc1ad918980",
+      "signature": "local-test-unsigned",
+      "encryption": {
+        "mode": "none"
+      }
+    },
+    {
+      "id": "scene-system_news__bloomberg_daily_20261211-v1",
+      "type": "scene_pack",
+      "packId": "system_news__bloomberg_daily_20261211",
+      "title": "Bloomberg Tech Daily Vocab 2026-12-11 (彭博科技每日词汇)",
+      "description": "彭博 Bloomberg Tech 2026-12-11《Nvidia Tightens Chip Controls, AI Safety Warnings Grow》每日英语学习包：20 词 / 10 短语 / 12 例句 / 4 对话，4 个 Mission。",
+      "level": "B1-C1",
+      "wordCount": 20,
+      "sentenceCount": 12,
+      "version": 1,
+      "sizeBytes": 4391095,
+      "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261211.bundle.zip",
+      "sha256": "ff0d4ec41cf7e9604aa1acc3c86c9ab6ea978071b1c5ae2fbdca54721ca81678",
       "signature": "local-test-unsigned",
       "encryption": {
         "mode": "none"
