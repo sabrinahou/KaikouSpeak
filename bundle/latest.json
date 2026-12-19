@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "github-main",
-  "generatedAt": "2026-12-18T13:36:06Z",
+  "generatedAt": "2026-12-19T13:29:53Z",
   "minAppVersionCode": 1,
   "bundles": [
     {
@@ -1850,6 +1850,24 @@
       "sizeBytes": 2876268,
       "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261217.bundle.zip",
       "sha256": "5b4c156a2063c2bee16730289bb166f0197d493e88dad390a8ac5ddf0da9020c",
+      "signature": "local-test-unsigned",
+      "encryption": {
+        "mode": "none"
+      }
+    },
+    {
+      "id": "scene-system_news__bloomberg_daily_20261218-v1",
+      "type": "scene_pack",
+      "packId": "system_news__bloomberg_daily_20261218",
+      "title": "Bloomberg Tech Daily Vocab 2026-12-18 (彭博科技每日词汇)",
+      "description": "彭博 Bloomberg Tech 2026-12-18《Nvidia Rethinks Overseas Business Amid Export Scrutiny》每日英语学习包：20 词 / 10 短语 / 12 例句 / 4 对话，4 个 Mission。",
+      "level": "B1-C1",
+      "wordCount": 20,
+      "sentenceCount": 12,
+      "version": 1,
+      "sizeBytes": 2994272,
+      "url": "https://raw.githubusercontent.com/sabrinahou/KaikouSpeak/main/bundle/system_news__bloomberg_daily_20261218.bundle.zip",
+      "sha256": "f2ba09b9bb02bb28321c1ae5c80b23d7fa5b4d3bd63db4e192a6301ccf01816f",
       "signature": "local-test-unsigned",
       "encryption": {
         "mode": "none"
